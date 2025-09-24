@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter, sans-serif;background:#000;color:#0ff;display:flex;align-items:center;justify-content:center;min-height:100vh}
+.hud{width:100%;max-width:980px;padding:18px}
+header h1{font-family:'Orbitron',sans-serif;color:#f00;text-shadow:0 0 8px #f00;margin:0}
+.subtitle{color:#6ff;margin:6px 0 14px 0}
+.camera-wrap{position:relative;width:100%;display:flex;justify-content:center}
+video,canvas{border-radius:10px;max-width:90%;width:720px;background:#000}
+video{display:block;box-shadow:0 0 30px rgba(0,255,255,0.08);border:3px solid rgba(0,255,255,0.12)}
+canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:auto}
+.controls{margin-top:12px;display:flex;gap:12px;align-items:center}
+button{background:#0ff;color:#000;border:none;padding:10px 14px;border-radius:8px;cursor:pointer;font-weight:600}
+#status{color:#9fd}
+.hidden{display:none}
+aside#infoPanel{position:fixed;right:18px;top:18px;width:320px;background:rgba(5,10,15,0.95);border:1px solid rgba(0,200,255,0.12);padding:12px;border-radius:10px;color:#cff;box-shadow:0 6px 30px rgba(0,0,0,0.6)}
+#closeInfo{float:right;background:transparent;color:#9ff;border:none;font-size:16px;cursor:pointer}
+#infoTitle{margin:0 0 8px 0;color:#0ff}
+#infoText{max-height:300px;overflow:auto;color:#cfe;line-height:1.4}
+#wikiLink{display:inline-block;margin-top:8px;color:#8ff}
+footer{margin-top:14px;color:#577;font-size:13px}
+@media(max-width:720px){video,canvas{width:94%}}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trevis Asistent</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- TensorFlow and COCO-SSD -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+</head>
+<body>
+  <div class="hud">
+    <header>
+      <h1>Trevis Asistent</h1>
+      <p class="subtitle">Ukázka rozpoznávání objektů — klikni na modrý rámeček pro info z Wikipedie</p>
+    </header>
+
+    <div class="camera-wrap">
+      <video id="video" autoplay playsinline></video>
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">Spustit kameru (zadní)</button>
+      <div id="status">Status: čekám</div>
+    </div>
+
+    <aside id="infoPanel" class="hidden">
+      <button id="closeInfo">Zavřít ×</button>
+      <h2 id="infoTitle"></h2>
+      <div id="infoText"></div>
+      <a id="wikiLink" target="_blank" rel="noopener">Otevřít na Wikipedii</a>
+    </aside>
+
+    <footer>
+      <small>Autor: Rosman — Trevis Asistent • Model běží lokálně v prohlížeči (COCO-SSD)</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
